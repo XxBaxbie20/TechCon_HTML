@@ -22,7 +22,7 @@ techcon2024/
 
 ## 🚀 Live Demo
 The website is hosted with **GitHub Pages**:  
-👉 [View TechCon 2024 Website](https://your-username.github.io/techcon2024/)  
+👉 [View TechCon 2024 Website](https://xxbaxbie20.github.io/TechCon_HTML/)  
 
 ## 🛠 Features
 - Semantic and accessible HTML structure (`<header>`, `<main>`, `<footer>`).  
